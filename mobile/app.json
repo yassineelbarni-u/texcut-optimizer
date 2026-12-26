@@ -1,0 +1,1 @@
+{"expo":{"name":"TexCut Optimizer","slug":"texcut-optimizer","scheme":"texcut","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","android":{"package":"com.texcut.optimizer"},"ios":{"bundleIdentifier":"com.texcut.optimizer"},"plugins":["expo-router"]}}

@@ -1,0 +1,9 @@
+backend/.venv/
+backend/texcut.db
+**/__pycache__/
+.pytest_cache/
+mobile/node_modules/
+mobile/node_modules-sdk54/
+mobile/package-lock-sdk54.json
+mobile/.expo/
+.env
